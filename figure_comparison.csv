@@ -1,0 +1,5 @@
+map,source_data_column,positions,cells_reproduced_by_generator,within_tolerance,tolerance,mean_abs_difference,largest_abs_difference,pearson_r
+"Fig. 6f inset, a-Rh-Se-L",PTFE Intensity - Rh₁Se₃ (BN),30,0,30,65.0,16.6,35.8,0.99
+"Fig. 6f inset, a-Rh-Se-L",PTFE Intensity - Rh₁Se₃ (duplicate) (BO),30,0,28,65.0,24.7,131.1,0.936
+"Fig. 6f inset, AuNPs",PTFE Intensity 1 - AuNPs (BS),30,30,30,65.0,11.7,25.1,0.997
+"Fig. 6f inset, AuNPs",PTFE Intensity 2 - AuNPs (BT),30,30,8,65.0,146.5,485.8,-0.003
