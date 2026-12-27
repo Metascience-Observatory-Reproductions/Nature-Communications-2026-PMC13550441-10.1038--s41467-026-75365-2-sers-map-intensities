@@ -5,7 +5,7 @@
 - The Source Data workbook gives the Fig. 6f SERS maps of PTFE intensity at 734 cm⁻¹ as columns on a 6 × 5 grid of positions (X 0–50 µm, Y 0–20 µm). Both AuNP columns, `PTFE Intensity 1 - AuNPs` and `PTFE Intensity 2 - AuNPs` (60 cells), are equal to NumPy normal draws after `np.random.seed(42)`.
 - The recipe is `0.8 * round(np.random.normal(862.274, sd), 2)`, with sd 0.25 × 862.274 for column 1 (draws 0–29) and 0.13 × 862.274 for column 2 (draws 60–89). All 60 cells reproduce at the 3 decimals the sheet stores.
 - The paper presents the maps as measurements: "Insets show SERS maps of intensity at 734 cm −1 across a 20 × 50 µm 2 area, with calculated relative standard deviation (RSD) values of 8.7% (a-Rh–Se-L) and 18.7% (AuNPs)" (Fig. 6 caption). It does not say that any values were simulated.
-- The published AuNP map plots column 1: the colour read from the published map at the 30 positions agrees with column 1 at all 30 (±65 intensity units, r = 0.997). The RSD of the 60 generated values together is 18.77% (n−1); the paper prints 18.7%.
+- The published AuNP map plots column 1: the colour read from the published map at the 30 positions agrees with column 1 at all 30 (±65 intensity units, r = 0.997). The RSD of column 1 alone is 23.61% (n−1); the RSD of the 60 generated values together is 18.77% (n−1) or 18.62% (n, as in the Methods' SD formula); the paper prints 18.7%.
 
 ## Paper
 
