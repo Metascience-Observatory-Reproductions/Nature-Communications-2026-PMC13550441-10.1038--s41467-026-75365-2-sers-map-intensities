@@ -234,6 +234,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated, difference and generated-as-stored for each of the 60 cells |
 | `checks.py` | the supporting observations |
 | `make_overlays.py` | reads the Fig. 6f insets from the article PDF; writes `figure_points.csv`, `figure_comparison.csv` and `overlays/figure_6f_replot.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv` | intensity read from each published map at the 30 positions |
 | `figure_comparison.csv` | per map and column: positions within tolerance |
 | `overlays/figure_6f_replot.png` | the replot and comparison (no published pixels) |
@@ -247,7 +248,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.1038--s41467-026-75365-2.pdf (the article PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
